@@ -1,7 +1,7 @@
 {
-  "name": "tumax-website",
+  "name": "manos-libres-website",
   "version": "1.0.0",
-  "description": "TuMax website with health monitoring",
+  "description": "Manos Libres website with health monitoring",
   "scripts": {
     "test": "echo \"No tests specified\" && exit 0"
   },
@@ -11,7 +11,7 @@
   "devDependencies": {},
   "repository": {
     "type": "git",
-    "url": "https://github.com/Usalab-ia/site.git"
+    "url": "https://github.com/manoslibresapp/site-manos-libres.git"
   },
   "keywords": ["website", "health-check", "monitoring"],
   "author": "GGGAM Entreprises LLC 3",
