@@ -9,6 +9,36 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        var SUPPORTED = { es: 1, en: 1, pt: 1 };
+        function normalize(code) {
+          var value = (code || "").toLowerCase();
+          if (value.indexOf("pt") === 0) return "pt";
+          if (value.indexOf("es") === 0) return "es";
+          if (value.indexOf("en") === 0) return "en";
+          return "";
+        }
+        var lang = "";
+        try {
+          lang = normalize(new URLSearchParams(location.search).get("lang"));
+        } catch (e) {}
+        if (!SUPPORTED[lang]) {
+          try { lang = normalize(localStorage.getItem("manoslibres-lang")); } catch (e2) {}
+        }
+        if (!SUPPORTED[lang]) {
+          var list = navigator.languages && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || ""];
+          for (var i = 0; i < list.length && !SUPPORTED[lang]; i++) {
+            lang = normalize(list[i]);
+          }
+        }
+        if (!SUPPORTED[lang]) lang = "es";
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+        document.documentElement.setAttribute("data-lang", lang);
+      })();
+    </script>
 </head>
 <body>
     <header class="site-header">
@@ -36,55 +66,39 @@
     </header>
     <main class="content-page">
         <h1 data-i18n="delete.h1">Eliminar Cuenta y Datos</h1>
-        <p><strong data-i18n="delete.updated">Última actualización: 8 de diciembre de 2026</strong></p>
-        
-        <h2 data-i18n="delete.h2request">Solicitud de Eliminación de Cuenta</h2>
-        <p data-i18n="delete.p1">Si deseas eliminar tu cuenta de Manos Libres y todos los datos asociados, puedes hacerlo siguiendo estos pasos:</p>
-        
+        <p><strong data-i18n="del.updated">Última actualización: 11 de diciembre de 2026</strong></p>
+        <p data-i18n-html="del.intro">Puedes eliminar tu cuenta de Manos Libres y todos tus datos en cualquier momento, directamente desde la app.</p>
+
+        <h2 data-i18n="del.h2app">Desde la app (inmediato)</h2>
         <div class="steps-box">
-            <h3 data-i18n="delete.h3steps">Pasos para Eliminar tu Cuenta:</h3>
             <ol>
-                <li data-i18n-html="delete.step1"><strong>Envía un correo electrónico</strong> a <a href="mailto:manoslibresapp@proton.me">manoslibresapp@proton.me</a> con el asunto "Solicitud de Eliminación de Cuenta"</li>
-                <li>
-                    <span data-i18n-html="delete.step2"><strong>Incluye la siguiente información</strong> en tu solicitud:</span>
-                    <ul>
-                        <li data-i18n="delete.liEmail">Tu dirección de correo electrónico asociada a la cuenta</li>
-                        <li data-i18n="delete.liUser">Tu nombre de usuario (si aplica)</li>
-                        <li data-i18n="delete.liConfirm">Una confirmación de que deseas eliminar permanentemente tu cuenta y todos los datos asociados</li>
-                    </ul>
-                </li>
-                <li data-i18n-html="delete.step3"><strong>Espera nuestra confirmación</strong> - Procesaremos tu solicitud dentro de 30 días hábiles</li>
+                <li data-i18n-html="del.app1">Abre Manos Libres y ve a <strong>Perfil</strong>.</li>
+                <li data-i18n-html="del.app2">Toca <strong>Eliminar cuenta</strong> y confirma.</li>
+                <li data-i18n-html="del.app3">Listo: tu cuenta se elimina de nuestros servidores y todos tus datos se borran de tu teléfono al instante.</li>
             </ol>
         </div>
 
-        <h2 data-i18n="delete.h2removed">Datos que se Eliminarán</h2>
-        <p data-i18n="delete.pRemoved">Al eliminar tu cuenta, se eliminarán permanentemente los siguientes datos:</p>
+        <h2 data-i18n="del.h2email">Si ya no tienes la app</h2>
+        <p data-i18n-html="del.email1">Escríbenos a <a href="mailto:manoslibresapp@proton.me">manoslibresapp@proton.me</a> con el asunto "Eliminar mi cuenta". Envíalo desde el correo de tu cuenta de Apple o Google, o indícanos cuál es.</p>
+        <p data-i18n-html="del.email2">Eliminaremos tu cuenta de nuestros servidores en un plazo máximo de <strong>30 días hábiles</strong> y te confirmaremos por correo.</p>
+
+        <h2 data-i18n="del.h2removed">Qué se elimina</h2>
         <ul>
-            <li data-i18n="delete.liProfile">Información de perfil de usuario (nombre, correo electrónico, nombre de usuario)</li>
-            <li data-i18n="delete.liHistory">Historial de uso de la aplicación</li>
-            <li data-i18n="delete.liPrefs">Preferencias y configuraciones de la cuenta</li>
-            <li data-i18n="delete.liContent">Cualquier contenido generado o guardado dentro de la aplicación</li>
-            <li data-i18n="delete.liAuth">Datos de autenticación y sesiones</li>
+            <li data-i18n-html="del.removedServer"><strong>De nuestros servidores:</strong> tu cuenta (nombre, correo e identificador de inicio de sesión de Apple o Google), tus sesiones y el permiso para enviarte notificaciones.</li>
+            <li data-i18n-html="del.removedPhone"><strong>De tu teléfono:</strong> tu progreso, rachas y puntos, tu perfil y foto, tus respuestas de la encuesta, tu compromiso, tus ajustes e idioma, y tus recordatorios.</li>
         </ul>
 
-        <h2 data-i18n="delete.h2kept">Datos que se Pueden Retener</h2>
-        <p data-i18n="delete.pKept">Por razones legales y operativas, podemos retener cierta información por períodos específicos:</p>
+        <h2 data-i18n="del.h2kept">Qué no se elimina</h2>
         <ul>
-            <li data-i18n-html="delete.liTx"><strong>Información de transacciones:</strong> Se puede retener información relacionada con compras o suscripciones durante el período requerido por ley (generalmente 7 años para fines fiscales y contables)</li>
-            <li data-i18n-html="delete.liSecurity"><strong>Registros de seguridad:</strong> Podemos mantener registros de actividades sospechosas o fraudulentas para proteger nuestros servicios y otros usuarios</li>
-            <li data-i18n-html="delete.liAnon"><strong>Datos anonimizados:</strong> Podemos conservar datos agregados y anonimizados que no identifiquen personalmente a ningún usuario</li>
+            <li data-i18n-html="del.keptSub"><strong>Tu suscripción:</strong> eliminar la cuenta no la cancela. Cancélala en los ajustes de tu cuenta de Apple o de Google Play (ver los <a href="terminos-de-uso.html">Términos de uso</a>).</li>
+            <li data-i18n-html="del.keptStores"><strong>Registros de compra:</strong> Apple y Google conservan los recibos de tus compras según sus propias políticas.</li>
+            <li data-i18n-html="del.keptLegal"><strong>Obligaciones legales:</strong> si la ley nos obliga a conservar algún dato, lo guardaremos solo el tiempo que exija.</li>
         </ul>
 
-        <h2 data-i18n="delete.h2period">Período de Retención</h2>
-        <p data-i18n="delete.pPeriod">Después de recibir tu solicitud de eliminación:</p>
-        <ul>
-            <li data-i18n-html="delete.li30">Procesaremos la eliminación de tu cuenta y datos personales dentro de <strong>30 días hábiles</strong></li>
-            <li data-i18n="delete.liLegal">Los datos que debemos retener por razones legales se conservarán según lo requiera la ley aplicable</li>
-            <li data-i18n="delete.liGone">Una vez eliminados, los datos no se pueden recuperar</li>
-        </ul>
+        <div class="warn-box">
+            <p data-i18n-html="del.warn"><strong>⚠️ Importante:</strong> la eliminación es permanente. Tu progreso y tus rachas no se pueden recuperar.</p>
+        </div>
 
-        <h2 data-i18n="delete.h2more">Información Adicional</h2>
-        <p data-i18n="delete.pMore">Si tienes preguntas sobre el proceso de eliminación de cuenta o sobre qué datos se eliminarán o retendrán, puedes contactarnos en:</p>
         <p class="contact-block">
             <strong data-i18n="delete.email">Email:</strong> <a href="mailto:manoslibresapp@proton.me">manoslibresapp@proton.me</a><br>
             <strong data-i18n="delete.address">Dirección:</strong> GGGAM Entreprises LLC 3<br>
@@ -92,12 +106,8 @@
             Dover, DE 19904, United States
         </p>
 
-        <div class="warn-box">
-            <p data-i18n-html="delete.warn"><strong>⚠️ Importante:</strong> La eliminación de tu cuenta es permanente e irreversible. Asegúrate de que realmente deseas eliminar tu cuenta antes de enviar la solicitud.</p>
-        </div>
-
         <div class="delete-cta">
-            <a href="mailto:manoslibresapp@proton.me?subject=Solicitud%20de%20Eliminaci%C3%B3n%20de%20Cuenta" data-delete-mail data-i18n="delete.cta" class="btn-primary">Solicitar Eliminación de Cuenta</a>
+            <a href="mailto:manoslibresapp@proton.me?subject=Eliminar%20mi%20cuenta" class="btn-primary" data-delete-mail data-i18n="del.cta">Pedir la eliminación por correo</a>
         </div>
     </main>
     <footer class="site-footer">
