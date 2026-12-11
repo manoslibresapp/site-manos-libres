@@ -41,7 +41,7 @@
       "delete.h2request": "Solicitud de Eliminación de Cuenta",
       "delete.p1": "Si deseas eliminar tu cuenta de Manos Libres y todos los datos asociados, puedes hacerlo siguiendo estos pasos:",
       "delete.h3steps": "Pasos para Eliminar tu Cuenta:",
-      "delete.step1": "<strong>Envía un correo electrónico</strong> a <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> con el asunto \"Solicitud de Eliminación de Cuenta\"",
+      "delete.step1": "<strong>Envía un correo electrónico</strong> a <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> con el asunto \"Solicitud de Eliminación de Cuenta\"",
       "delete.step2": "<strong>Incluye la siguiente información</strong> en tu solicitud:",
       "delete.liEmail": "Tu dirección de correo electrónico asociada a la cuenta",
       "delete.liUser": "Tu nombre de usuario (si aplica)",
@@ -100,7 +100,7 @@
       "faq.q4": "¿Es privada?",
       "faq.a4": "Sí. Puedes proteger la app con Face ID para que nadie más vea tu progreso.",
       "faq.q5": "¿Reemplaza a un profesional?",
-      "faq.a5": "No. Manos Libres es una herramienta de apoyo. Si lo necesitas, busca ayuda profesional. Para dudas sobre la app, escríbenos a <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> o revisa la <a href=\"politica-de-privacidad.html\">política de privacidad</a>.",
+      "faq.a5": "No. Manos Libres es una herramienta de apoyo. Si lo necesitas, busca ayuda profesional. Para dudas sobre la app, escríbenos a <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> o revisa la <a href=\"politica-de-privacidad.html\">política de privacidad</a>.",
       "cta.title": "Da el primer paso hoy",
       "cta.sub": "Descarga Manos Libres en iOS o Android y empieza tu racha.",
       "phone.role": "carrusel"
@@ -127,7 +127,7 @@
       "delete.h2request": "Account Deletion Request",
       "delete.p1": "If you want to delete your Manos Libres account and all associated data, follow these steps:",
       "delete.h3steps": "How to delete your account:",
-      "delete.step1": "<strong>Send an email</strong> to <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> with the subject \"Account Deletion Request\"",
+      "delete.step1": "<strong>Send an email</strong> to <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> with the subject \"Account Deletion Request\"",
       "delete.step2": "<strong>Include the following</strong> in your request:",
       "delete.liEmail": "The email address linked to the account",
       "delete.liUser": "Your username (if applicable)",
@@ -186,7 +186,7 @@
       "faq.q4": "Is it private?",
       "faq.a4": "Yes. You can lock the app with Face ID so no one else sees your progress.",
       "faq.q5": "Does it replace a professional?",
-      "faq.a5": "No. Manos Libres is a support tool. If you need it, please seek professional help. For questions about the app, email us at <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> or read the <a href=\"politica-de-privacidad.html\">privacy policy</a>.",
+      "faq.a5": "No. Manos Libres is a support tool. If you need it, please seek professional help. For questions about the app, email us at <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> or read the <a href=\"politica-de-privacidad.html\">privacy policy</a>.",
       "cta.title": "Take the first step today",
       "cta.sub": "Download Manos Libres on iOS or Android and start your streak.",
       "phone.role": "carousel"
@@ -213,7 +213,7 @@
       "delete.h2request": "Pedido de exclusão de conta",
       "delete.p1": "Se quiser excluir sua conta do Manos Libres e todos os dados associados, siga estes passos:",
       "delete.h3steps": "Como excluir sua conta:",
-      "delete.step1": "<strong>Envie um e-mail</strong> para <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> com o assunto \"Pedido de exclusão de conta\"",
+      "delete.step1": "<strong>Envie um e-mail</strong> para <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> com o assunto \"Pedido de exclusão de conta\"",
       "delete.step2": "<strong>Inclua as seguintes informações</strong> no pedido:",
       "delete.liEmail": "O e-mail associado à conta",
       "delete.liUser": "Seu nome de usuário (se houver)",
@@ -272,7 +272,7 @@
       "faq.q4": "É privado?",
       "faq.a4": "Sim. Você pode proteger o app com Face ID para que ninguém mais veja seu progresso.",
       "faq.q5": "Substitui um profissional?",
-      "faq.a5": "Não. O Manos Libres é uma ferramenta de apoio. Se precisar, procure ajuda profissional. Para dúvidas sobre o app, escreva para <a href=\"mailto:main@manoslibresapp.com\">main@manoslibresapp.com</a> ou leia a <a href=\"politica-de-privacidad.html\">política de privacidade</a>.",
+      "faq.a5": "Não. O Manos Libres é uma ferramenta de apoio. Se precisar, procure ajuda profissional. Para dúvidas sobre o app, escreva para <a href=\"mailto:manoslibresapp@proton.me\">manoslibresapp@proton.me</a> ou leia a <a href=\"politica-de-privacidad.html\">política de privacidade</a>.",
       "cta.title": "Dê o primeiro passo hoje",
       "cta.sub": "Baixe o Manos Libres no iOS ou Android e comece sua sequência.",
       "phone.role": "carrossel"
@@ -376,7 +376,7 @@
 
     var mailCta = document.querySelector("[data-delete-mail]");
     if (mailCta) {
-      mailCta.href = "mailto:main@manoslibresapp.com?subject=" + encodeURIComponent(t(lang, "delete.mailSubject"));
+      mailCta.href = "mailto:manoslibresapp@proton.me?subject=" + encodeURIComponent(t(lang, "delete.mailSubject"));
     }
 
     var header = document.querySelector(".site-header");

@@ -780,3 +780,21 @@ h3,
 .faq-item button {
   color: inherit;
 }
+
+/* Legal pages: one block per language, shown by html[data-lang] */
+.legal-lang { display: none; }
+html:not([data-lang]) .legal-lang[data-legal-lang="es"],
+html[data-lang="es"] .legal-lang[data-legal-lang="es"],
+html[data-lang="en"] .legal-lang[data-legal-lang="en"],
+html[data-lang="pt"] .legal-lang[data-legal-lang="pt"] { display: block; }
+.content-page h2 { margin-top: 2em; }
+.content-page h3 { margin-top: 1.4em; }
+.legal-table { overflow-x: auto; margin: 1em 0; }
+.legal-table table { border-collapse: collapse; width: 100%; font-size: 0.92em; }
+.legal-table th,
+.legal-table td {
+  border: 1px solid var(--surface-border, #2a2f3a);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
