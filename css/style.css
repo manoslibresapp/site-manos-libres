@@ -1,21 +1,21 @@
 :root {
-  --bg: radial-gradient(1200px 600px at 10% -10%, #2a2470 0%, transparent 55%), radial-gradient(900px 500px at 100% 8%, #123f4a 0%, transparent 50%), radial-gradient(800px 500px at 50% 100%, #1b263b 0%, transparent 55%), #0f1726;
-  --ink: #f1f4fa;
+  --bg: radial-gradient(1200px 600px at 10% -10%, #1c1752 0%, transparent 55%), radial-gradient(900px 500px at 100% 8%, #174950 0%, transparent 50%), #0f1115;
+  --ink: #e8ecf4;
   --muted: #a8b0c2;
-  --body: #d3d9e6;
-  --accent: #8b83ff;
-  --accent-rgb: 139, 131, 255;
+  --body: #a8b0c2;
+  --accent: #3ec1d3;
+  --accent-rgb: 62, 193, 211;
   --on-accent: #0f1115;
   --link: #3ec1d3;
-  --surface: rgba(255, 255, 255, 0.06);
-  --surface-solid: #1a2333;
-  --surface-border: rgba(255, 255, 255, 0.08);
-  --surface-muted: rgba(255, 255, 255, 0.06);
-  --warn-bg: rgba(245, 180, 0, 0.12);
-  --header-bg: rgba(20, 28, 44, 0.82);
-  --screen-bg: linear-gradient(180deg, #171a21 0%, #232a55 100%);
+  --surface: #171a21;
+  --surface-solid: #1e222b;
+  --surface-border: #2a2f3a;
+  --surface-muted: #1e222b;
+  --warn-bg: rgba(244, 162, 97, 0.2);
+  --header-bg: rgba(23, 26, 33, 0.88);
+  --screen-bg: #0f1115;
   --screen-ink: #e8ecf4;
-  --screen-chip: rgba(139, 131, 255, 0.2);
+  --screen-chip: rgba(62, 193, 211, 0.2);
   --icon-filter: invert(1);
   --white: #ffffff;
   --font-head: "DM Sans", Arial, Helvetica, sans-serif;
@@ -774,4 +774,9 @@ h3,
   .lang-switch button {
     padding: 6px 6px;
   }
+}
+
+/* Buttons do not inherit text color; needed on dark themes */
+.faq-item button {
+  color: inherit;
 }
